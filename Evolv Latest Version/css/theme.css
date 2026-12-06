@@ -1,0 +1,429 @@
+
+/* ==============================
+   EVOLV - THEME (DAY / NIGHT),
+   LANGUAGE TOOLS & RTL
+   Loaded last so it can override.
+================================ */
+
+:root {
+    /* Manrope for Latin, Readex Pro supplies the Arabic glyphs */
+    --font-main: 'Manrope', 'Readex Pro', sans-serif;
+}
+
+body {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+
+/* ==============================
+   1. HEADER TOOLS (language + theme)
+================================ */
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.nav-tools {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.tool-btn {
+    height: 38px;
+    min-width: 38px;
+    padding: 0 10px;
+    border: 1px solid #DAD9D5;
+    border-radius: 4px;
+    background: transparent;
+    color: var(--dark);
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: border-color 0.3s ease, color 0.3s ease, background-color 0.3s ease;
+}
+
+.tool-btn:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+.tool-btn:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+}
+
+.tool-btn svg {
+    width: 17px;
+    height: 17px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* Light mode shows the moon (click = go dark); dark mode shows the sun */
+.theme-toggle .icon-sun { display: none; }
+html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+html[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
+
+.nav-tools-mobile { display: none; }
+
+
+/* ==============================
+   2. DARK MODE
+================================ */
+
+html[data-theme="dark"] {
+    color-scheme: dark;
+
+    --primary: #7466F0;
+    --dark: #F1F0EC;
+    --light: #101114;
+    --gray: #9A9EA6;
+    --surface-dark: #07080A;
+}
+
+/* Logo: dark mark becomes white on a dark page */
+html[data-theme="dark"] .header .logo img {
+    filter: invert(1);
+}
+
+/* Buttons & outlines */
+html[data-theme="dark"] .nav-cta,
+html[data-theme="dark"] .menu-toggle,
+html[data-theme="dark"] .secondary-btn,
+html[data-theme="dark"] .tool-btn {
+    border-color: #34363B;
+}
+
+html[data-theme="dark"] .nav-cta:hover,
+html[data-theme="dark"] .secondary-btn:hover,
+html[data-theme="dark"] .tool-btn:hover {
+    border-color: var(--primary);
+}
+
+html[data-theme="dark"] .menu-toggle[aria-expanded="true"] {
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+html[data-theme="dark"] .primary-btn:hover {
+    background: #5F50E0;
+}
+
+html[data-theme="dark"] .cta-button {
+    color: #15171B;
+}
+
+html[data-theme="dark"] .cta-button:hover {
+    color: var(--white);
+}
+
+html[data-theme="dark"] .final-cta {
+    background: #2B1DB8;
+}
+
+html[data-theme="dark"] .contact-submit:hover {
+    background: #5F50E0;
+}
+
+/* Muted text */
+html[data-theme="dark"] .hero-content > p,
+html[data-theme="dark"] .about-description p,
+html[data-theme="dark"] .services-header > p,
+html[data-theme="dark"] .service-info p,
+html[data-theme="dark"] .services-footer > span,
+html[data-theme="dark"] .project-details > p,
+html[data-theme="dark"] .services-intro p,
+html[data-theme="dark"] .service-detail-content p {
+    color: #A0A4AC;
+}
+
+html[data-theme="dark"] .project-tags span {
+    color: #A0A4AC;
+    border-color: #34363B;
+}
+
+/* Surfaces */
+html[data-theme="dark"] .services-section,
+html[data-theme="dark"] .about-story,
+html[data-theme="dark"] .contact-section,
+html[data-theme="dark"] .service-detail:nth-of-type(even) {
+    background: #16171B;
+}
+
+html[data-theme="dark"] .service-detail:nth-of-type(odd) {
+    background: #101114;
+}
+
+html[data-theme="dark"] .project-card,
+html[data-theme="dark"] .service-detail-image,
+html[data-theme="dark"] .contact-form-wrapper {
+    background-color: #1C1E23;
+}
+
+html[data-theme="dark"] .project-card {
+    background: #1C1E23;
+}
+
+html[data-theme="dark"] .contact-form-wrapper {
+    background: #1C1E23;
+}
+
+/* Lines */
+html[data-theme="dark"] .services-list,
+html[data-theme="dark"] .service-item,
+html[data-theme="dark"] .service-detail,
+html[data-theme="dark"] .principles-grid,
+html[data-theme="dark"] .principle-card {
+    border-color: #2C2E34;
+}
+
+html[data-theme="dark"] .service-arrow {
+    border-color: #3A3C42;
+}
+
+html[data-theme="dark"] .service-item:hover .service-arrow {
+    border-color: var(--primary);
+}
+
+html[data-theme="dark"] .service-detail-content .text-link {
+    border-bottom-color: #55575D;
+}
+
+html[data-theme="dark"] .service-detail-content .text-link:hover {
+    color: var(--primary);
+}
+
+/* Form */
+html[data-theme="dark"] .form-group input,
+html[data-theme="dark"] .form-group select,
+html[data-theme="dark"] .form-group textarea {
+    border-bottom-color: #3A3C42;
+}
+
+html[data-theme="dark"] .form-group input:focus,
+html[data-theme="dark"] .form-group select:focus,
+html[data-theme="dark"] .form-group textarea:focus {
+    border-bottom-color: var(--primary);
+}
+
+html[data-theme="dark"] .form-group input::placeholder,
+html[data-theme="dark"] .form-group textarea::placeholder {
+    color: #6F737B;
+}
+
+html[data-theme="dark"] .form-group select option {
+    background: #1C1E23;
+    color: var(--dark);
+}
+
+/* Photos sit a little softer on a dark page */
+html[data-theme="dark"] .hero-visual img,
+html[data-theme="dark"] .service-detail-image img {
+    filter: brightness(0.9);
+}
+
+/* Desktop nav links (the mobile panel keeps its own colours) */
+@media (min-width: 701px) {
+    html[data-theme="dark"] .nav-links a {
+        color: #B5B8C0;
+    }
+
+    html[data-theme="dark"] .nav-links a:hover,
+    html[data-theme="dark"] .nav-links a.active {
+        color: var(--primary);
+    }
+}
+
+
+/* ==============================
+   3. MOBILE: tools move into the menu
+================================ */
+
+@media (max-width: 700px) {
+
+    .nav-actions {
+        margin-inline-start: auto;
+        margin-inline-end: 10px;
+    }
+
+    .nav-actions .nav-tools {
+        display: none;
+    }
+
+    .nav-cta {
+        margin: 0;
+    }
+
+    .nav-links .nav-tools-mobile {
+        display: flex;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    .nav-links .tool-btn {
+        color: var(--white);
+        border-color: rgba(255, 255, 255, 0.3);
+    }
+
+    .nav-links .tool-btn:hover {
+        color: #A69DFF;
+        border-color: #A69DFF;
+    }
+
+    html[data-theme="dark"] .nav-links .tool-btn {
+        border-color: rgba(255, 255, 255, 0.3);
+    }
+}
+
+
+/* ==============================
+   4. ARABIC / RTL
+================================ */
+
+/* Arabic joins letters, so tight tracking and tight leading break it */
+html[lang="ar"] * {
+    letter-spacing: 0 !important;
+}
+
+html[lang="ar"] h1 { line-height: 1.4 !important; }
+html[lang="ar"] h2 { line-height: 1.45 !important; }
+html[lang="ar"] h3 { line-height: 1.5 !important; }
+
+html[dir="rtl"] .nav-links a::after {
+    left: auto;
+    right: 0;
+}
+
+/* Arrows point up-left in Arabic, so they nudge that way on hover */
+html[dir="rtl"] .text-link:hover span,
+html[dir="rtl"] .services-footer a:hover span,
+html[dir="rtl"] .project-link:hover span,
+html[dir="rtl"] .cta-button:hover span,
+html[dir="rtl"] .contact-submit:hover span {
+    transform: translate(-4px, -4px);
+}
+
+html[dir="rtl"] .services-footer a span {
+    margin-left: 0;
+    margin-right: 8px;
+}
+
+html[dir="rtl"] .cta-decoration {
+    right: auto;
+    left: -20px;
+}
+
+html[dir="rtl"] .service-detail-number {
+    padding-left: 0;
+    padding-right: 35px;
+}
+
+html[dir="rtl"] .service-detail-number::before {
+    left: auto;
+    right: 0;
+}
+
+/* Email / phone stay left-to-right so they read correctly */
+html[dir="rtl"] .contact-detail a {
+    direction: ltr;
+    unicode-bidi: isolate;
+}
+
+html[dir="rtl"] .form-group input[type="email"] {
+    direction: ltr;
+    text-align: right;
+}
+
+/* About: principle cards, borders move to the other side */
+html[dir="rtl"] .principle-card {
+    padding: 30px 0 25px 25px;
+}
+
+html[dir="rtl"] .principle-card:not(:first-child) {
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+html[dir="rtl"] .principle-card:not(:last-child) {
+    border-right: none;
+    border-left: 1px solid #DCDAD5;
+}
+
+html[data-theme="dark"][dir="rtl"] .principle-card:not(:last-child) {
+    border-left-color: #2C2E34;
+}
+
+@media (max-width: 992px) {
+    html[dir="rtl"] .principle-card:nth-child(2) {
+        border-left: none;
+    }
+
+    html[dir="rtl"] .principle-card:nth-child(3) {
+        padding-right: 0;
+    }
+}
+
+@media (max-width: 700px) {
+    html[dir="rtl"] .principle-card,
+    html[dir="rtl"] .principle-card:not(:first-child) {
+        padding: 25px 0;
+        border-left: none;
+        border-right: none;
+    }
+
+    /* Mobile menu slides in from the left */
+    html[dir="rtl"] .nav-links {
+        right: auto;
+        left: 0;
+        transform: translateX(-100%);
+    }
+
+    html[dir="rtl"] .nav-links.active {
+        transform: translateX(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body, .tool-btn { transition: none !important; }
+}
+
+/* English-only words keep left-to-right order inside the Arabic page
+   (fixes ".EVOLV" and ".STRONGER SELF" punctuation flipping) */
+html[dir="rtl"] .strip-mark,
+html[dir="rtl"] .cta-decoration,
+html[dir="rtl"] .project-preview,
+html[dir="rtl"] .browser-bar div {
+    direction: ltr;
+}
+
+html[dir="rtl"] .project-preview {
+    text-align: right;
+}
+
+/* About: how we work */
+html[data-theme="dark"] .about-process,
+html[data-theme="dark"] .promise-card {
+    border-color: #2C2E34;
+}
+
+html[data-theme="dark"] .promise-card {
+    border-top-color: var(--primary);
+}
+
+/* Contact: reply note */
+.reply-note {
+    margin-top: 14px;
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 700;
+}

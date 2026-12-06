@@ -1,0 +1,293 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta data-i18n-content name="description" content="EVOLV services: business websites, custom web applications, e-commerce, business automation, and ongoing maintenance and support.">
+
+    <title data-i18n>Our Services | EVOLV</title>
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="EVOLV">
+    <meta property="og:title" content="Our Services | EVOLV">
+    <meta property="og:description" content="EVOLV services: business websites, custom web applications, e-commerce, business automation, and ongoing maintenance and support.">
+    <meta property="og:url" content="https://evolv10.vercel.app/services.html">
+    <meta property="og:image" content="https://evolv10.vercel.app/assets/images/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://evolv10.vercel.app/assets/images/og-image.png">
+
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/images/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+    <meta name="theme-color" content="#1F0EB3">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <script src="js/theme-init.js"></script>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/services.css">
+    <link rel="stylesheet" href="css/theme.css">
+
+    <!-- JavaScript -->
+    <script src="js/i18n.js" defer></script>
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                <img src="assets/images/evolv-mark.svg" alt="EVOLV logo" width="36" height="36">
+                <span>EVOLV</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a data-i18n href="index.html">Home</a></li>
+                <li><a data-i18n href="services.html">Services</a></li>
+                <li><a data-i18n href="about.html">About</a></li>
+                <li><a data-i18n href="contact.html">Contact</a></li>
+                <li class="nav-tools nav-tools-mobile">
+                    <button type="button" class="tool-btn lang-toggle" data-lang-toggle aria-label="Switch language"><span data-lang-label>عربي</span></button>
+                    <button type="button" class="tool-btn theme-toggle" data-theme-toggle aria-label="Switch to dark mode"><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+                </li>
+                <li class="nav-mail"><a href="mailto:ahmed.s.elonaby.dev@gmail.com">ahmed.s.elonaby.dev@gmail.com</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <div class="nav-tools">
+                    <button type="button" class="tool-btn lang-toggle" data-lang-toggle aria-label="Switch language"><span data-lang-label>عربي</span></button>
+                    <button type="button" class="tool-btn theme-toggle" data-theme-toggle aria-label="Switch to dark mode"><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+                </div>
+                <a data-i18n href="contact.html" class="nav-cta">
+                    Let's Talk <span>↗</span>
+                </a>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="navLinks">
+                <span></span>
+                <span></span>
+            </button>
+
+        </nav>
+
+        <div class="nav-overlay" id="navOverlay"></div>
+    </header>
+
+
+    <main>
+
+        <!-- Services Introduction -->
+        <section class="services-intro">
+            <span data-i18n class="section-label">WHAT WE DO / OUR SERVICES</span>
+
+            <h1 data-i18n>
+                Technology that
+                <span>moves business forward.</span>
+            </h1>
+
+            <p data-i18n>
+                Five ways we help businesses get online, work smarter, and grow.
+            </p>
+        </section>
+
+
+        <!-- Service 01 -->
+        <section class="service-detail" id="business-websites">
+            <div class="service-detail-content">
+                <span data-i18n class="service-detail-number">01 / BUSINESS WEBSITES</span>
+
+                <h2 data-i18n>Build a digital presence that earns trust.</h2>
+
+                <p data-i18n>
+                    Professional websites that communicate your brand,
+                    showcase your services, and help customers connect
+                    with your business.
+                </p>
+
+                <a data-i18n href="contact.html" class="text-link">
+                    Discuss your project ↗
+                </a>
+            </div>
+
+            <div class="service-detail-image">
+                <!-- Image will be added here -->
+            </div>
+        </section>
+
+
+        <!-- Service 02 -->
+        <section class="service-detail reverse" id="web-applications">
+            <div class="service-detail-content">
+                <span data-i18n class="service-detail-number">02 / CUSTOM WEB APPLICATIONS</span>
+
+                <h2 data-i18n>Software built around the way you work.</h2>
+
+                <p data-i18n>
+                    Custom web applications designed to support
+                    specific business processes, manage information,
+                    and improve everyday operations.
+                </p>
+
+                <a data-i18n href="contact.html" class="text-link">
+                    Discuss your project ↗
+                </a>
+            </div>
+
+            <div class="service-detail-image">
+                <!-- Image will be added here -->
+            </div>
+        </section>
+
+
+        <!-- Service 03 -->
+        <section class="service-detail" id="ecommerce">
+            <div class="service-detail-content">
+                <span data-i18n class="service-detail-number">03 / E-COMMERCE SOLUTIONS</span>
+
+                <h2 data-i18n>Turn your products into online experiences.</h2>
+
+                <p data-i18n>
+                    E-commerce websites that make it easier for
+                    customers to explore products, place orders,
+                    and shop with confidence.
+                </p>
+
+                <a data-i18n href="contact.html" class="text-link">
+                    Discuss your project ↗
+                </a>
+            </div>
+
+            <div class="service-detail-image">
+                <!-- Image will be added here -->
+            </div>
+        </section>
+
+
+        <!-- Service 04 -->
+        <section class="service-detail reverse" id="business-automation">
+            <div class="service-detail-content">
+                <span data-i18n class="service-detail-number">04 / BUSINESS AUTOMATION</span>
+
+                <h2 data-i18n>Less repetitive work. More room to grow.</h2>
+
+                <p data-i18n>
+                    Digital workflows that reduce repetitive tasks,
+                    connect business processes, and help teams work
+                    more efficiently.
+                </p>
+
+                <a data-i18n href="contact.html" class="text-link">
+                    Discuss your project ↗
+                </a>
+            </div>
+
+            <div class="service-detail-image">
+                <!-- Image will be added here -->
+            </div>
+        </section>
+
+
+        <!-- Service 05 -->
+        <section class="service-detail" id="maintenance-support">
+            <div class="service-detail-content">
+                <span data-i18n class="service-detail-number">05 / MAINTENANCE & SUPPORT</span>
+
+                <h2 data-i18n>Keep your digital products running.</h2>
+
+                <p data-i18n>
+                    Ongoing maintenance, updates, troubleshooting,
+                    and technical support to keep your website
+                    reliable and up to date.
+                </p>
+
+                <a data-i18n href="contact.html" class="text-link">
+                    Discuss your project ↗
+                </a>
+            </div>
+
+            <div class="service-detail-image">
+                <!-- Image will be added here -->
+            </div>
+        </section>
+
+
+        <!-- Final CTA -->
+        <section class="final-cta">
+            <span data-i18n class="section-label">HAVE A PROJECT IN MIND?</span>
+
+            <h2 data-i18n>
+                Not sure which one <span>you need?</span>
+            </h2>
+
+            <p data-i18n>
+                Tell us about your business, and we'll recommend the right solution.
+            </p>
+
+            <a data-i18n href="contact.html" class="cta-button">
+                Start a Conversation <span>↗</span>
+            </a>
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo">
+                    <img src="assets/images/evolv-mark.svg" alt="EVOLV logo" width="36" height="36">
+                    <span>EVOLV</span>
+                </a>
+
+                <p data-i18n>Digital Solutions</p>
+
+                <span data-i18n class="footer-tagline">
+                    Advancing Society Through Innovation.
+                </span>
+            </div>
+
+            <div class="footer-column">
+                <h4 data-i18n>EXPLORE</h4>
+                <a data-i18n href="index.html">Home</a>
+                <a data-i18n href="services.html">Services</a>
+                <a data-i18n href="about.html">About</a>
+                <a data-i18n href="index.html#work">Selected Work</a>
+            </div>
+
+            <div class="footer-column">
+                <h4 data-i18n>GET IN TOUCH</h4>
+                <a data-i18n href="contact.html">Contact Us ↗</a>
+                <a data-i18n href="contact.html">Start a Project</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p data-i18n>© <span id="currentYear"></span> EVOLV. All rights reserved.</p>
+            <span data-i18n>BUILT FOR WHAT'S NEXT.</span>
+        </div>
+
+    </footer>
+
+</body>
+</html>
