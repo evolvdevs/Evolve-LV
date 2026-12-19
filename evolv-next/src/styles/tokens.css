@@ -1,0 +1,35 @@
+/* EVOLV design tokens.
+   Palette: Deep Dark #15171B, Off White #F4F3EF, Gray #92969E and the brand blue #001E8C.
+   Every other blue below is a tint/shade of #001E8C, used for light, depth and hover states. */
+:root {
+  --ink: #15171B;
+  --ink-2: #0F1115;
+  --paper: #F4F3EF;
+  --gray: #92969E;
+
+  --brand: #001E8C; /* primary brand colour */
+  --brand-900: #000A33;
+  --brand-800: #00134F;
+  --brand-600: #0A2FBF; /* hover / lighter fills */
+  --brand-500: #2347D9; /* buttons and focus on dark grounds (white text 6:1) */
+  --brand-300: #8FA6FF; /* text accents on dark grounds */
+  --brand-100: #D5DDFF;
+
+  --line-dark: rgba(255, 255, 255, 0.14);
+  --line-light: rgba(21, 23, 27, 0.14);
+  --text-on-dark: rgba(244, 243, 239, 0.78);
+  --text-on-light: rgba(21, 23, 27, 0.74);
+
+  /* functional colour for form errors only */
+  --error: #FF9B9B;
+
+  --font-sans: var(--font-manrope), system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-ar: var(--font-arabic), var(--font-manrope), system-ui, 'Segoe UI', Tahoma, sans-serif;
+
+  --container: 1280px;
+  --gutter: clamp(20px, 5vw, 56px);
+  --section-y: clamp(72px, 10vw, 140px);
+  --header-h: 76px;
+  --radius: 10px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
