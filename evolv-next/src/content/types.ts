@@ -59,6 +59,11 @@ export interface Content {
     title: string;
     steps: { title: string; text: string }[];
   };
+  faq: {
+    eyebrow: string;
+    title: string;
+    items: { question: string; answer: string }[];
+  };
   cta: { title: string; button: string; whatsapp: string; whatsappMessage: string };
   servicesPage: {
     eyebrow: string;
@@ -123,6 +128,7 @@ export interface Content {
     rights: string;
     linkedin: string;
     instagram: string;
+    x: string;
   };
   whatsappFloat: { label: string; aria: string; message: string };
   notFound: { title: string; text: string; home: string };

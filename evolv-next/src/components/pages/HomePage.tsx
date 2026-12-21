@@ -24,7 +24,7 @@ export function HomePage({ lang }: { lang: Lang }) {
               url: absoluteUrl('/'),
               logo: `${SITE_URL}/favicon.svg`,
               email: SITE.email,
-              sameAs: [SITE.linkedin, SITE.instagram],
+              sameAs: [SITE.linkedin, SITE.instagram, SITE.x],
             },
             {
               '@type': 'WebSite',
@@ -154,6 +154,25 @@ export function HomePage({ lang }: { lang: Lang }) {
               </Reveal>
             ))}
           </ol>
+        </div>
+      </section>
+
+      <section className="section section--dark" aria-labelledby="faq-title">
+        <div className="container split">
+          <Reveal className="split__head">
+            <p className="eyebrow">{c.faq.eyebrow}</p>
+            <h2 id="faq-title" className="h2">
+              {c.faq.title}
+            </h2>
+          </Reveal>
+          <Reveal className="faq">
+            {c.faq.items.map((f) => (
+              <details key={f.question} className="faq__item">
+                <summary className="faq__question">{f.question}</summary>
+                <p className="faq__answer">{f.answer}</p>
+              </details>
+            ))}
+          </Reveal>
         </div>
       </section>
 

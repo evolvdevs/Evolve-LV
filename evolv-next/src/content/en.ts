@@ -6,14 +6,14 @@ export const en: Content = {
   locale: 'en_US',
   meta: {
     home: {
-      title: 'EVOLV Software Studio | Website Development for Businesses',
+      title: 'EVOLV Software Studio | Software Solutions for Businesses',
       description:
-        'EVOLV Software Studio builds business websites, custom websites, landing pages and redesigns for companies in Egypt, Saudi Arabia, the UAE and international markets.',
+        'EVOLV Software Studio provides software solutions, including business, e-commerce and custom websites, for companies in Egypt, Saudi Arabia, the UAE and international markets.',
     },
     services: {
-      title: 'Web Development Services | EVOLV Software Studio',
+      title: 'Software Development Services | EVOLV Software Studio',
       description:
-        'Business websites, custom websites, landing pages, website redesign and responsive development. What each involves, the problem it solves and what you receive.',
+        'Business websites, e-commerce websites and custom websites. What each involves, the problem it solves and what you receive.',
     },
     work: {
       title: 'Selected Work | EVOLV Software Studio',
@@ -23,7 +23,7 @@ export const en: Content = {
     about: {
       title: 'About | EVOLV Software Studio',
       description:
-        'EVOLV is a founder-led studio specializing in professional website development for businesses. Read about its approach and working principles.',
+        'EVOLV is a founder-led studio specializing in software solutions for businesses. Read about its approach and working principles.',
     },
     contact: {
       title: 'Contact | Start a Project | EVOLV Software Studio',
@@ -48,22 +48,22 @@ export const en: Content = {
     skip: 'Skip to content',
   },
   brand: {
-    descriptor: 'Website development studio',
+    descriptor: 'Software solutions studio',
     description:
-      'EVOLV Software Studio designs and develops websites for businesses.',
+      'EVOLV Software Studio designs and develops software for businesses.',
   },
   hero: {
-    headline: 'Websites built to bring you clients.',
+    headline: 'Empowering customers with innovative technologies',
     primaryCta: 'Start your project',
     secondaryCta: 'View work',
   },
   intro: {
-    text: 'EVOLV Software Studio designs and develops websites for business owners in Egypt, Saudi Arabia, the UAE and international markets.',
-    note: 'Founder-led. You work directly with the developer building your website.',
+    text: 'EVOLV Software Studio designs and develops software for business owners in Egypt, Saudi Arabia, the UAE and international markets.',
+    note: 'Founder-led. You work directly with the developer building your software.',
   },
   servicesOverview: {
     eyebrow: 'Services',
-    title: 'Web development for businesses',
+    title: 'Software solutions for businesses',
     items: [
       {
         id: 'business-websites',
@@ -72,27 +72,15 @@ export const en: Content = {
           'A professional website that presents your business and makes you easy to contact.',
       },
       {
+        id: 'ecommerce-websites',
+        title: 'E-commerce Websites',
+        summary: 'An online store where customers browse your products and order from you.',
+      },
+      {
         id: 'custom-websites',
         title: 'Custom Websites',
         summary:
           'A website designed and built around your requirements, not a template.',
-      },
-      {
-        id: 'landing-pages',
-        title: 'Landing Pages',
-        summary: 'One focused page for a single service, offer or campaign.',
-      },
-      {
-        id: 'website-redesign',
-        title: 'Website Redesign',
-        summary:
-          'A new design and build for a website that no longer fits your business.',
-      },
-      {
-        id: 'responsive-development',
-        title: 'Responsive Development',
-        summary:
-          'Layouts that work properly on phones, tablets and desktops.',
       },
     ],
     cta: 'All services',
@@ -116,7 +104,7 @@ export const en: Content = {
     items: [
       {
         title: 'Direct communication',
-        text: 'You talk to the developer building your website, from the first message to launch.',
+        text: 'You talk to the developer building your software, from the first message to launch.',
       },
       {
         title: 'Planned around your business',
@@ -150,6 +138,28 @@ export const en: Content = {
       },
     ],
   },
+  faq: {
+    eyebrow: 'FAQ',
+    title: 'Common questions',
+    items: [
+      {
+        question: 'How long does a project take?',
+        answer: 'It depends on the size of the project, the number of pages and the features you need. We agree on the timeline with you once we know the details, before we start.',
+      },
+      {
+        question: 'How is the price decided?',
+        answer: 'By the type of project, the number of pages and the features. Send us your project details and we will reply with a quote.',
+      },
+      {
+        question: 'What should I prepare before we start?',
+        answer: 'An overview of your business and services, plus your logo and photos if you have them.',
+      },
+      {
+        question: 'Will the website work on phones?',
+        answer: 'Yes. We design and test it on phones, tablets and computers.',
+      },
+    ],
+  },
   cta: {
     title: 'Tell us about your project.',
     button: 'Start a project',
@@ -158,8 +168,8 @@ export const en: Content = {
   },
   servicesPage: {
     eyebrow: 'Services',
-    title: 'Web development',
-    lead: 'EVOLV specializes in one thing: professional websites for businesses. These are the five kinds of website project it covers.',
+    title: 'Software solutions',
+    lead: 'EVOLV builds professional software for businesses. These are the three kinds of project it covers.',
     exampleLabel: 'Example',
     cta: 'Start a project',
     items: [
@@ -186,6 +196,26 @@ export const en: Content = {
         example: 'IRON HOUSE (concept project)',
       },
       {
+        id: 'ecommerce-websites',
+        title: 'E-commerce Websites',
+        summary: '',
+        involvesLabel: 'What it involves',
+        involves: [
+          'Organizing products and categories',
+          'Product pages, cart and checkout',
+          'Agreeing the payment and delivery options before the build',
+        ],
+        problemLabel: 'Problem it addresses',
+        problem: 'You sell products and need customers to browse and order online, not only through messages.',
+        receiveLabel: 'What you receive',
+        receive: [
+          'A responsive online store',
+          'Product, cart and checkout pages',
+          'A way to manage products and orders',
+          'Deployment and handover',
+        ],
+      },
+      {
         id: 'custom-websites',
         title: 'Custom Websites',
         summary: '',
@@ -204,63 +234,6 @@ export const en: Content = {
           'A structure that is ready for new content',
         ],
       },
-      {
-        id: 'landing-pages',
-        title: 'Landing Pages',
-        summary: '',
-        involvesLabel: 'What it involves',
-        involves: [
-          'One page built around one service, offer or campaign',
-          'One clear action for the visitor',
-        ],
-        problemLabel: 'Problem it addresses',
-        problem:
-          'A general website can dilute a single message. A landing page gives visitors one thing to read and one thing to do.',
-        receiveLabel: 'What you receive',
-        receive: [
-          'A single responsive page',
-          'A contact or WhatsApp action',
-          'Page metadata for search and sharing',
-        ],
-      },
-      {
-        id: 'website-redesign',
-        title: 'Website Redesign',
-        summary: '',
-        involvesLabel: 'What it involves',
-        involves: [
-          'Reviewing your current website',
-          'Restructuring content, then rebuilding the design and code',
-        ],
-        problemLabel: 'Problem it addresses',
-        problem:
-          'Your current website looks outdated, is hard to use on phones or no longer reflects your business.',
-        receiveLabel: 'What you receive',
-        receive: [
-          'A new design and page structure',
-          'A responsive rebuild',
-          'Your existing content moved over',
-        ],
-      },
-      {
-        id: 'responsive-development',
-        title: 'Responsive Development',
-        summary: '',
-        involvesLabel: 'What it involves',
-        involves: [
-          'Building layouts for phones, tablets, laptops and desktops',
-          'Testing navigation, forms and text on each screen size',
-        ],
-        problemLabel: 'Problem it addresses',
-        problem:
-          'Visitors cannot use your website comfortably on some devices.',
-        receiveLabel: 'What you receive',
-        receive: [
-          'Layouts tested across common screen sizes',
-          'Touch-friendly navigation and forms',
-          'Readable typography on small screens',
-        ],
-      },
     ],
   },
   workPage: {
@@ -271,11 +244,11 @@ export const en: Content = {
   aboutPage: {
     eyebrow: 'About',
     title: 'About EVOLV Software Studio',
-    lead: 'EVOLV is a founder-led studio specializing in professional website development for businesses.',
+    lead: 'EVOLV is a founder-led studio specializing in software solutions for businesses.',
     sections: [
       {
         title: 'What EVOLV stands for',
-        text: 'EVOLV builds one thing: business websites. A single specialization keeps the work consistent and the communication simple.',
+        text: 'EVOLV builds software for businesses. A clear focus keeps the work consistent and the communication simple.',
       },
       {
         title: 'Approach',
@@ -331,10 +304,8 @@ export const en: Content = {
     servicePh: 'Select a service',
     serviceOptions: [
       'Business Website',
+      'E-commerce Website',
       'Custom Website',
-      'Landing Page',
-      'Website Redesign',
-      'Responsive Development',
       'Not sure yet',
     ],
     message: 'Project details',
@@ -366,6 +337,7 @@ export const en: Content = {
     rights: 'EVOLV Software Studio. All rights reserved.',
     linkedin: 'LinkedIn',
     instagram: 'Instagram',
+    x: 'X',
   },
   whatsappFloat: {
     label: 'WhatsApp',

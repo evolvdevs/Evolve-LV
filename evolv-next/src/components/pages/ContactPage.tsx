@@ -3,6 +3,7 @@ import { SITE, whatsappLink, type Lang } from '@/lib/site';
 import { SiteShell } from '../SiteShell';
 import { ContactForm } from '../ContactForm';
 import { Reveal } from '../Reveal';
+import { SocialLinks } from '../SocialLinks';
 
 export function ContactPage({ lang }: { lang: Lang }) {
   const c = getContent(lang);
@@ -45,13 +46,8 @@ export function ContactPage({ lang }: { lang: Lang }) {
               </div>
               <div>
                 <dt>{p.socialLabel}</dt>
-                <dd className="details__social">
-                  <a href={SITE.linkedin} target="_blank" rel="noopener noreferrer">
-                    {c.footer.linkedin}
-                  </a>
-                  <a href={SITE.instagram} target="_blank" rel="noopener noreferrer">
-                    {c.footer.instagram}
-                  </a>
+                <dd>
+                  <SocialLinks c={c} />
                 </dd>
               </div>
             </dl>

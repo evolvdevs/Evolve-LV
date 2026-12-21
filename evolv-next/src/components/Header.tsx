@@ -132,6 +132,17 @@ export function Header(props: HeaderProps) {
           </div>
         </div>
 
+        <Link
+          href={props.switchHref}
+          className="lang-switch header__lang"
+          lang={props.switchLang}
+          hrefLang={props.switchLang}
+          aria-label={props.switchAria}
+          onClick={() => setOpen(false)}
+        >
+          {props.switchLabel}
+        </Link>
+
         <button
           ref={toggleRef}
           type="button"

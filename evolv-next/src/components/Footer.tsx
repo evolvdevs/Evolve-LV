@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import type { Content } from '@/content';
 import { LogoMark } from './Logo';
+import { SocialLinks } from './SocialLinks';
 import { SITE, ROUTE_KEYS, routePath, whatsappLink, type Lang } from '@/lib/site';
 
 export function Footer({ lang, c }: { lang: Lang; c: Content }) {
@@ -45,18 +46,7 @@ export function Footer({ lang, c }: { lang: Lang; c: Content }) {
             </li>
           </ul>
           <h2 className="footer__title footer__title--spaced">{c.footer.follow}</h2>
-          <ul>
-            <li>
-              <a href={SITE.linkedin} target="_blank" rel="noopener noreferrer">
-                {c.footer.linkedin}
-              </a>
-            </li>
-            <li>
-              <a href={SITE.instagram} target="_blank" rel="noopener noreferrer">
-                {c.footer.instagram}
-              </a>
-            </li>
-          </ul>
+          <SocialLinks c={c} />
         </div>
       </div>
       <div className="container footer__bottom">

@@ -17,6 +17,13 @@ uniform float uTime;
 uniform float uMobile;
 
 float hash(vec2 p) {
+  // Phones: integer hash. The float hash below can lose precision on mobile GPUs
+  // and leave hard seams between noise cells.
+  if (uMobile > 0.5) {
+    uvec2 q = uvec2(ivec2(p) + 1024) * uvec2(1597334673u, 3812015801u);
+    uint n = (q.x ^ q.y) * 1597334673u;
+    return float(n >> 8) * (1.0 / 16777216.0);
+  }
   p = fract(p * vec2(123.34, 456.21));
   p += dot(p, p + 45.32);
   return fract(p.x * p.y);
@@ -70,7 +77,17 @@ void main() {
     mask *= smoothstep(0.08, 0.32, abs(uv.x));
   }
   float h = field(p, t);
-  float gx = dFdx(h), gy = dFdy(h);
+  float gx, gy;
+  if (uMobile > 0.5) {
+    // Per-pixel differences: dFdx/dFdy work on 2x2 blocks, which show up as
+    // jagged edges once the canvas is stretched on a high-density screen.
+    float px = 1.0 / uRes.y;
+    gx = field(p + vec2(2.16 * px, 0.0), t) - h;
+    gy = field(p + vec2(0.0, 1.755 * px), t) - h;
+  } else {
+    gx = dFdx(h);
+    gy = dFdy(h);
+  }
   float g = length(vec2(gx, gy)) * uRes.y * 0.55;
   vec3 n = normalize(vec3(-gx * uRes.y * 0.5, -gy * uRes.y * 0.5, 1.0));
   float light = clamp(dot(n, normalize(vec3(-0.5, 0.6, 0.65))), 0.0, 1.0);

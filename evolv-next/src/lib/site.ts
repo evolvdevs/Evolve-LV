@@ -13,6 +13,7 @@ export const SITE = {
   whatsappDisplay: '+20 127 556 3252',
   linkedin: 'https://www.linkedin.com/in/evolv-studio-903324457',
   instagram: 'https://www.instagram.com/evolv.studio33',
+  x: 'https://x.com/EvolvSoftware',
   ironHouseUrl: 'https://iron-house-alpha.vercel.app/index.html',
 } as const;
 

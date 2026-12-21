@@ -64,8 +64,10 @@ export function HeroBackground() {
     const resize = () => {
       const rect = canvas.getBoundingClientRect();
       const mobile = rect.width < 768;
-      let scale = Math.min(window.devicePixelRatio || 1, 1.5) * (mobile ? 0.75 : 0.55);
-      const maxPixels = 1_100_000;
+      let scale = mobile
+        ? Math.min(window.devicePixelRatio || 1, 2) * 0.85
+        : Math.min(window.devicePixelRatio || 1, 1.5) * 0.55;
+      const maxPixels = mobile ? 850_000 : 1_100_000;
       if (rect.width * rect.height * scale * scale > maxPixels) {
         scale = Math.sqrt(maxPixels / (rect.width * rect.height));
       }
