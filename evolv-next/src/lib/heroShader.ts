@@ -11,6 +11,8 @@ void main() { gl_Position = vec4(aPos, 0.0, 1.0); }
 
 export const HERO_FRAG = `#version 300 es
 precision highp float;
+// Integers default to mediump (16-bit on many phones); the hash needs 32 bits.
+precision highp int;
 out vec4 outColor;
 uniform vec2 uRes;
 uniform float uTime;
